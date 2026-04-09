@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NCBI Search Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="container" style="width: 500px;">
+        <h1>NCBI Result</h1>
+        <div class="result-box">
+            {% if disease %}
+            <h2 style="color: #2980b9;">{{ disease.name }}</h2>
+            <p><strong>Information:</strong> {{ disease.description }}</p>
+            <p><small>Source: {{ disease.source }}</small></p>
+            {% else %}
+            <p style="color: #e74c3c;">No information found on NCBI for "{{ query }}".</p>
+            {% endif %}
+        </div>
+        <br>
+        <a href="/" style="text-decoration: none; color: #4facfe;">← New Search</a>
+    </div>
+</body>
+
+</html>

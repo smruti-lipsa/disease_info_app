@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Disease Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Health Check</h1>
+        <p>Search for Diseases</p>
+        <form action="/search" method="POST">
+            <input type="text" name="disease_name" placeholder="Search (e.g. Flu)..." required>
+            <button type="submit" id="searchBtn">Search</button>
+        </form>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>
